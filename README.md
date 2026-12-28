@@ -4,7 +4,7 @@
 
 # nomancry-inprod/homebrew-tap
 
-Official Homebrew tap for **[NC](https://github.com/nomancry-inprod/nc)** (`v3.5.0`) on macOS (`arm64` / `x86_64`) and Linux (`arm64` / `x86_64`).
+Official Homebrew tap for **[NC (Nomancry)](https://github.com/nomancry-inprod/nomancry)** on macOS (`arm64` / `x86_64`) and Linux (`arm64` / `x86_64`).
 
 ## Install
 
@@ -13,10 +13,14 @@ brew install nomancry-inprod/tap/nc
 nc --version
 ```
 
-`nc run` and `nc build` also need a C compiler, such as Clang or GCC.
+`nc run` and `nc build` also require a C99 compiler, such as Clang or GCC.
 
 ## Upgrade
 
 ```sh
 brew update && brew upgrade nc
 ```
+
+## Contributing
+
+See [`AGENTS.md`](AGENTS.md) for formula verification, `MAJOR.FEATURE.HOTFIX` versioning, and Pull Request guidelines.
