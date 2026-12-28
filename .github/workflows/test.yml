@@ -35,8 +35,8 @@ jobs:
           brew test nomancry-inprod/tap/nc
           expected=$(sed -n 's/^  version "\(.*\)"$/\1/p' "$(brew --repository nomancry-inprod/tap)/Formula/nc.rb")
           nc --version | grep -F "nc $expected "
-          printf 'mod hello\n\npub fn main() uses [IO] {\n    print("hello")\n}\n' > hello.isr
-          test "$(nc run hello.isr)" = "hello"
+          printf 'mod hello\n\npub fn main() uses [IO] {\n    print("hello")\n}\n' > hello.nc
+          test "$(nc run hello.nc)" = "hello"
 
   install-macos:
     name: Verify Homebrew formula (macOS ARM64)
@@ -54,5 +54,5 @@ jobs:
           brew test nomancry-inprod/tap/nc
           expected=$(sed -n 's/^  version "\(.*\)"$/\1/p' "$(brew --repository nomancry-inprod/tap)/Formula/nc.rb")
           nc --version | grep -F "nc $expected "
-          printf 'mod hello\n\npub fn main() uses [IO] {\n    print("hello")\n}\n' > hello.isr
-          test "$(nc run hello.isr)" = "hello"
+          printf 'mod hello\n\npub fn main() uses [IO] {\n    print("hello")\n}\n' > hello.nc
+          test "$(nc run hello.nc)" = "hello"
