@@ -26,17 +26,17 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f
-      - name: Install and test Isurus
+      - name: Install and test NC
         env:
           HOMEBREW_NO_AUTO_UPDATE: "1"
           HOMEBREW_NO_INSTALL_CLEANUP: "1"
         run: |
-          brew install benthica/tap/isurus
-          brew test benthica/tap/isurus
-          expected=$(sed -n 's/^  version "\(.*\)"$/\1/p' "$(brew --repository benthica/tap)/Formula/isurus.rb")
-          isurus --version | grep -F "isurus $expected "
+          brew install nomancry-inprod/tap/nc
+          brew test nomancry-inprod/tap/nc
+          expected=$(sed -n 's/^  version "\(.*\)"$/\1/p' "$(brew --repository nomancry-inprod/tap)/Formula/nc.rb")
+          nc --version | grep -F "nc $expected "
           printf 'mod hello\n\npub fn main() uses [IO] {\n    print("hello")\n}\n' > hello.isr
-          test "$(isurus run hello.isr)" = "hello"
+          test "$(nc run hello.isr)" = "hello"
 
   install-macos:
     name: Verify Homebrew formula (macOS ARM64)
@@ -45,14 +45,14 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f
-      - name: Install and test Isurus
+      - name: Install and test NC
         env:
           HOMEBREW_NO_AUTO_UPDATE: "1"
           HOMEBREW_NO_INSTALL_CLEANUP: "1"
         run: |
-          brew install benthica/tap/isurus
-          brew test benthica/tap/isurus
-          expected=$(sed -n 's/^  version "\(.*\)"$/\1/p' "$(brew --repository benthica/tap)/Formula/isurus.rb")
-          isurus --version | grep -F "isurus $expected "
+          brew install nomancry-inprod/tap/nc
+          brew test nomancry-inprod/tap/nc
+          expected=$(sed -n 's/^  version "\(.*\)"$/\1/p' "$(brew --repository nomancry-inprod/tap)/Formula/nc.rb")
+          nc --version | grep -F "nc $expected "
           printf 'mod hello\n\npub fn main() uses [IO] {\n    print("hello")\n}\n' > hello.isr
-          test "$(isurus run hello.isr)" = "hello"
+          test "$(nc run hello.isr)" = "hello"

@@ -4,19 +4,19 @@
 
 # nomancry-inprod/homebrew-tap
 
-Official Homebrew tap for **[Isurus](https://github.com/nomancry-inprod/nc)** (`v3.5.0`) on macOS (`arm64` / `x86_64`) and Linux (`arm64` / `x86_64`).
+Official Homebrew tap for **[NC](https://github.com/nomancry-inprod/nc)** (`v3.5.0`) on macOS (`arm64` / `x86_64`) and Linux (`arm64` / `x86_64`).
 
 ## Install
 
 ```sh
 brew install nomancry-inprod/tap/nc
-isurus --version
+nc --version
 ```
 
-`isurus run` and `isurus build` also need a C compiler, such as Clang or GCC.
+`nc run` and `nc build` also need a C compiler, such as Clang or GCC.
 
 ## Upgrade
 
 ```sh
-brew update && brew upgrade isurus
+brew update && brew upgrade nc
 ```
