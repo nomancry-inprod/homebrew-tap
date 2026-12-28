@@ -2,14 +2,14 @@
   <img src="assets/brand/banner.jpg" width="100%" alt="Homebrew Tap banner">
 </p>
 
-# benthica/homebrew-tap
+# nomancry-inprod/homebrew-tap
 
-Official Homebrew tap for **[Isurus](https://github.com/benthica/isurus)** (`v3.5.0`) on macOS (`arm64` / `x86_64`) and Linux (`arm64` / `x86_64`).
+Official Homebrew tap for **[Isurus](https://github.com/nomancry-inprod/nc)** (`v3.5.0`) on macOS (`arm64` / `x86_64`) and Linux (`arm64` / `x86_64`).
 
 ## Install
 
 ```sh
-brew install benthica/tap/isurus
+brew install nomancry-inprod/tap/nc
 isurus --version
 ```
 
