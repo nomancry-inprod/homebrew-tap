@@ -1,4 +1,4 @@
-# AGENTS.md — Working Guide for AI Agents on `homebrew-tap`
+# AGENTS.md: Working Guide for AI Agents on `homebrew-tap`
 
 `nomancry-inprod/homebrew-tap` is the official Homebrew tap for **[NC (Nomancry)](https://github.com/nomancry-inprod/nomancry)** on macOS (`arm64` / `x86_64`) and Linux (`arm64` / `x86_64`).
 
