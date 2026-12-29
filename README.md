@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.jpg" width="100%" alt="Homebrew Tap banner">
+  <img src="assets/brand/logo-y2k.png" width="280" alt="homebrew-tap logo">
 </p>
 
 # nomancry-inprod/homebrew-tap
