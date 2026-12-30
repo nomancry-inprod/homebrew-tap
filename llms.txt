@@ -1,6 +1,6 @@
 # homebrew-tap (`nomancry-inprod/homebrew-tap`)
 
-> Official Homebrew tap distributing the Nomancry (`nc` v4.4.0) compiler formula for macOS and Linux.
+> Official Homebrew tap distributing the Nomancry (`nc` v0.0.41) compiler formula for macOS and Linux.
 
 ## Primary Links
 - [README](README.md): Install and upgrade commands via `brew`
