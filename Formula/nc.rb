@@ -34,8 +34,8 @@ class Nc < Formula
 
   def caveats
     <<~EOS
-       and  require a C99 compiler (for example,
-      Xcode Command Line Tools on macOS, or / on Linux).
+      `nc run` and `nc build` require a C99 compiler (for example,
+      Xcode Command Line Tools on macOS, or `gcc`/`clang` on Linux).
     EOS
   end
 
