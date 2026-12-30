@@ -3,24 +3,24 @@
 class Nc < Formula
   desc "Systems language compiler with capability checks, contracts, and C99 codegen"
   homepage "https://nomancry-inprod.github.io/nomancry/"
-  version "4.0.0"
+  version "4.4.0"
   license "MIT"
 
   on_macos do
     url "https://github.com/nomancry-inprod/nomancry/archive/refs/tags/v#{version}.tar.gz"
-    sha256 "16013458580cbdd0821ecd357a82b85657c7efb60d5b080e71e54fcdc3da34b9"
+    sha256 "d6694c21314dead7947c20c9005aa8621d10c723cd06d75afd0da4ca60f267f1"
     depends_on "rust" => :build
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nomancry-inprod/nomancry/releases/download/v#{version}/nc-linux-arm64.tar.gz"
-      sha256 "80fa019afbc9dc2c645862d7156f0f838963d66d83d128f24e233cfca64d43b3"
+      sha256 "96d5e14aacf5d4240bb737241e593e447b917fa938a59bc9569dd1feb2a41137"
     end
 
     on_intel do
       url "https://github.com/nomancry-inprod/nomancry/releases/download/v#{version}/nc-linux-x86_64.tar.gz"
-      sha256 "e93d1be9eebb8a150ae00bc78c2ac0aa6ace02d3c57186ffd17ebc5598086d56"
+      sha256 "80c13a9b22b570a30009dcc8940e5c6ce83156582df2e71a1ea617110adfdf3f"
     end
   end
 
@@ -34,8 +34,8 @@ class Nc < Formula
 
   def caveats
     <<~EOS
-      `nc run` and `nc build` require a C99 compiler (for example,
-      Xcode Command Line Tools on macOS, or `gcc`/`clang` on Linux).
+       and  require a C99 compiler (for example,
+      Xcode Command Line Tools on macOS, or / on Linux).
     EOS
   end
 
