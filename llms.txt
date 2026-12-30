@@ -1,0 +1,8 @@
+# homebrew-tap (`nomancry-inprod/homebrew-tap`)
+
+> Official Homebrew tap distributing the Nomancry (`nc` v4.4.0) compiler formula for macOS and Linux.
+
+## Primary Links
+- [README](README.md): Install and upgrade commands via `brew`
+- [Agent Guide](AGENTS.md): Formula update and verification rules
+- [Formula/nc.rb](Formula/nc.rb): Homebrew formula definition
