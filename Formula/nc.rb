@@ -3,24 +3,24 @@
 class Nc < Formula
   desc "Systems language compiler with capability checks, contracts, and C99 codegen"
   homepage "https://nomancry-inprod.github.io/nomancry/"
-  version "0.0.41"
+  version "0.0.43"
   license "MIT"
 
   on_macos do
     url "https://github.com/nomancry-inprod/nomancry/archive/refs/tags/v#{version}.tar.gz"
-    sha256 "5ac711afacd8170bfd45ff61851b9bec83f7672a24ff307036d27e1069c25cf2"
+    sha256 "804dcd318300ba399f32daa559c175628f0d00aace9a4c44cade9c933490b962"
     depends_on "rust" => :build
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nomancry-inprod/nomancry/releases/download/v#{version}/nc-linux-arm64.tar.gz"
-      sha256 "96d5e14aacf5d4240bb737241e593e447b917fa938a59bc9569dd1feb2a41137"
+      sha256 "2f65cb2b5163e822a18b2c445ea659a27663ca3f2d0ad11f563c1ca6c5ef851c"
     end
 
     on_intel do
       url "https://github.com/nomancry-inprod/nomancry/releases/download/v#{version}/nc-linux-x86_64.tar.gz"
-      sha256 "80c13a9b22b570a30009dcc8940e5c6ce83156582df2e71a1ea617110adfdf3f"
+      sha256 "ff8c0b7bdd8851f0fe8f7126feb1e20e1e0f2e31a80ac06535faaff753cdc4bf"
     end
   end
 
@@ -40,7 +40,6 @@ class Nc < Formula
   end
 
   test do
-    assert_predicate bin/"nc", :executable?
-    shell_output("#{bin}/nc --version")
+    assert_match version.to_s, shell_output("#{bin}/nc --version")
   end
 end
